@@ -7,8 +7,8 @@ Taller 2 - Modelado de Arquitectura Empresarial para la Gestión de Información
 ## 👥 Integrantes del equipo
 
 * Daniel Santiago Ramírez Chinchilla (danielsramirez@unisabana.edu.co | Santii08)
-* Nombre Integrante 2 (correo@unisabana.edu.co)
-* Nombre Integrante 3 (correo@unisabana.edu.co)
+* Juan Pablo Aponte Veloza (juanapve@unisabana.edu.co)
+* Julian Andres Pedraza Padilla (julianpepa@unisabana.edu.co)
 
 ---
 
