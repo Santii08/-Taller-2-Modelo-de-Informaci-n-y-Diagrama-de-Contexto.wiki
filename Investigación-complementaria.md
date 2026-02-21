@@ -108,18 +108,6 @@ Este tipo de modelado es esencial para garantizar la integridad de los datos en 
 
 Los ERDs en supply chain modelan el proceso completo de producción y distribución de un producto, desde la adquisición de materias primas hasta la venta final. Las entidades típicas incluyen Proveedor, Materia Prima, Producto, Almacén, Distribuidor y Cliente. Las relaciones de cardinalidad reflejan la complejidad de los flujos de materiales y la trazabilidad de los lotes (Wondershare EdrawMax, 2025).
 
-### 6.6 Restaurantes y Servicios de Alimentación
-
-En la industria de alimentos y restaurantes, los ERDs modelan las interacciones entre entidades como Cliente, Mesa, Pedido, Menú, Platillo e Ingrediente. Las relaciones describen flujos como la revisión del menú, la iniciación del pedido, la especificación de instrucciones de entrega y el proceso de pago (TechTarget, 2025; Wondershare EdrawMax, 2025).
-
-### 6.7 Educación e Instituciones Académicas
-
-Los sistemas universitarios son contextos frecuentes para la aplicación de ERDs. Las entidades típicas incluyen Estudiante, Profesor, Curso, Departamento, Facultad y Centro. Las relaciones definen que un estudiante se inscribe en múltiples cursos, que un profesor enseña un curso y que un departamento pertenece a una facultad. Este tipo de modelado también es directamente aplicable al contexto de gestión de encuestas académicas, donde las relaciones entre directores de programa, profesores y reportes de participación deben ser estructuradas con claridad (Wondershare EdrawMax, 2025).
-
-### 6.8 Reingeniería de Procesos de Negocio (BPR)
-
-Los ERDs son herramientas esenciales cuando las organizaciones analizan y rediseñan sus bases de datos en iniciativas de reingeniería de procesos de negocio. Al comparar las bases de datos existentes con un ERD, los ingenieros pueden identificar errores de diseño que estén causando problemas operativos. La vista panorámica que ofrece el ERD facilita la detección de redundancias, cuellos de botella e ineficiencias en los flujos de datos (IBM, 2025; TechTarget, 2025).
-
 ---
 
 ## 7. Herramientas de la Industria para ERD
