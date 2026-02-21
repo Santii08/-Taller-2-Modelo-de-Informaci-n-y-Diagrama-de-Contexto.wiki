@@ -102,31 +102,4 @@ Este tipo de modelo es utilizado en sistemas reales de gestión hospitalaria, do
 
 ---
 
-## 🔍 Investigación complementaria
-
-### Tema investigado:
-
-Modelado de datos y Arquitectura Empresarial en sistemas de salud
-
-### Resumen:
-
-El modelado de datos es una parte fundamental de la Arquitectura Empresarial, ya que permite representar la estructura de la información dentro de una organización. Uno de los modelos más utilizados es el modelo entidad-relación, el cual permite identificar las entidades principales y sus relaciones.
-
-En el sector salud, este tipo de modelado es especialmente importante debido a la gran cantidad de información que se maneja, como datos de pacientes, citas, médicos y facturación. Sistemas como los Electronic Health Records (EHR) utilizan modelos de entidades para organizar la información clínica y permitir su acceso seguro y eficiente.
-
-Además, frameworks como TOGAF establecen que la arquitectura de datos es uno de los pilares fundamentales de la arquitectura empresarial, junto con la arquitectura de negocio, aplicación y tecnología. Esto permite asegurar que los sistemas estén alineados con los objetivos de la organización.
-
-En el contexto del taller, el modelado de entidades permitió representar la estructura de información de la clínica, facilitando la comprensión del sistema y su funcionamiento.
-
----
-
-## 📚 Referencias
-
-* [1] The Open Group. TOGAF Standard, Version 10. 2022. https://www.opengroup.org/togaf
-* [2] Object Management Group. Entity Relationship Modeling. https://www.omg.org
-* [3] Sommerville, Ian. Software Engineering. 10th Edition. Pearson, 2015.
-* [4] HealthIT.gov. Electronic Health Records Overview. https://www.healthit.gov
-
----
-
 *Este documento hace parte de la entrega del taller 2 del curso AREM (Arquitectura Empresarial) - Universidad de La Sabana.*
