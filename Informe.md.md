@@ -1,4 +1,4 @@
-# 📄 Informe Técnico del Taller
+# 📄 Informe Técnico del Caso Base
 
 ## 🔖 Nombre del Taller
 
