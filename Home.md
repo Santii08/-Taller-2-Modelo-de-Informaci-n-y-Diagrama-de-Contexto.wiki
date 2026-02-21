@@ -1,6 +1,6 @@
 # Home
 
-## 🛠️ Bienvenido al Taller 2: Modelo de Información y Diagrama de Contexto
+##  Bienvenido al Taller 2: Modelo de Información y Diagrama de Contexto
 
 Este proyecto corresponde al desarrollo del **Taller 2 de Arquitectura Empresarial**, en el cual se modelan las entidades principales del dominio del negocio y los flujos de información entre actores y sistemas.
 
@@ -8,7 +8,7 @@ El objetivo es representar la estructura de la información mediante un **Modelo
 
 ---
 
-## 🎯 Propósito del Taller
+##  Propósito del Taller
 
 Este taller tiene como objetivo modelar las entidades principales del dominio del cliente y los flujos de información entre actores y sistemas, mediante:
 
@@ -20,7 +20,7 @@ Este modelado permite entender la estructura de los datos y su flujo dentro del 
 
 ---
 
-## 🏥 Caso Base: Clínica Salud Viva
+##  Caso Base: Clínica Salud Viva
 
 La Clínica Salud Viva es una institución que ofrece servicios médicos presenciales y virtuales. La clínica gestiona información relacionada con pacientes, citas, médicos, facturación y servicios médicos.
 
@@ -36,7 +36,7 @@ Una correcta estructuración del modelo de información permite mejorar la gesti
 
 ---
 
-## 🧠 Elementos Modelados
+##  Elementos Modelados
 
 ### Entidades principales
 
@@ -77,7 +77,7 @@ Incluye:
 
 ---
 
-## 🧪 Desarrollo del Taller
+##  Desarrollo del Taller
 
 ### Parte 1: Trabajo en Clase
 
@@ -98,6 +98,4 @@ Después de la clase, el equipo debe:
 - Redactar el informe técnico  
 - Documentar referencias e investigación  
 
----
 
-## 📁 Estructura del Proyecto
