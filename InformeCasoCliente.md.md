@@ -77,7 +77,7 @@ El modelo incluye dos representaciones complementarias:
 
 
 **Figura 2 — Diagrama de Contexto de Negocio (Notación Tablas Relacionales):**
-<img width="711" height="541" alt="DIAGRAMA DE CONTEXTO DE NEGOCIO drawio" src="https://github.com/user-attachments/assets/71766086-c770-41ed-a0d3-87ccf9fbd8fc" />
+![DIAGRAMA DE CONTEXTO DE NEGOCIO drawio](https://github.com/user-attachments/assets/73c46975-68d3-43d5-8a53-3c38017ed06a)
 
 
 Los diagramas muestran las siguientes relaciones:
