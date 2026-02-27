@@ -23,15 +23,10 @@ Este modelado permite entender la estructura de los datos y su flujo dentro del 
 ##  Caso Base: Clínica Salud Viva
 
 La Clínica Salud Viva es una institución que ofrece servicios médicos presenciales y virtuales. La clínica gestiona información relacionada con pacientes, citas, médicos, facturación y servicios médicos.
+ 
+## Caso cliente: Gestión y Distribución de Reportes de Encuestas Académicas
 
-Esta información se administra mediante múltiples sistemas que deben interoperar, tales como:
-
-- ERP clínico  
-- Sistema de agendamiento  
-- Base de datos de pacientes  
-- Sistemas de aseguradoras  
-- Sistema de notificaciones  
-
+El proceso de gestión de encuestas académicas inicia a partir de la recepción de un reporte general de resultados, generado por el sistema proveedor de encuestas. Dicho reporte consolida la información obtenida de las encuestas académicas y sirve como insumo principal para la elaboración de reportes personalizados.
 
 ##  Desarrollo del Taller
 
