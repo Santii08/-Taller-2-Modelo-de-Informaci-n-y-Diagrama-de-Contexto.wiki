@@ -66,8 +66,10 @@ En sistemas reales como SAP Healthcare o sistemas HIS, este tipo de modelado es 
 
 ## Diagrama final entregado
 
-Enlace al modelo:  
+**Figura 1 — Modelo Entidad–Relación (Notación Chen): **
 <img width="614" height="608" alt="image" src="https://github.com/user-attachments/assets/5058d102-3168-4167-be6d-961b0f9291c0" />
+
+**Figura 2 — Diagrama de Contexto de Negocio (Notación Tablas Relacionales):**
 <img width="948" height="670" alt="image" src="https://github.com/user-attachments/assets/0ccb45ae-01d4-4d59-a8b9-4bef89991a0b" />
 
 
