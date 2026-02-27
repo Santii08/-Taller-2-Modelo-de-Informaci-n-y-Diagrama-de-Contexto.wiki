@@ -26,7 +26,7 @@ La Clínica Salud Viva es una institución que ofrece servicios médicos presenc
  
 ## Caso cliente: Gestión y Distribución de Reportes de Encuestas Académicas
 
-El proceso de gestión de encuestas académicas inicia a partir de la recepción de un reporte general de resultados, generado por el sistema proveedor de encuestas. Dicho reporte consolida la información obtenida de las encuestas académicas y sirve como insumo principal para la elaboración de reportes personalizados.
+En la Universidad de La Sabana el proceso de gestión de encuestas académicas inicia a partir de la recepción de un reporte general de resultados, generado por el sistema proveedor de encuestas. Dicho reporte consolida la información obtenida de las encuestas académicas y sirve como insumo principal para la elaboración de reportes personalizados.
 
 ##  Desarrollo del Taller
 
