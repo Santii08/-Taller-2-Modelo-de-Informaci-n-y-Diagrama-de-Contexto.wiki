@@ -73,9 +73,12 @@ En sistemas reales como plataformas LMS (Learning Management Systems) o sistemas
 
 El modelo incluye dos representaciones complementarias:
 
-**Figura 1 — Modelo Entidad–Relación (Notación Chen):** representa las entidades, sus atributos y las relaciones entre ellas mediante la notación clásica de rombos y óvalos.
+**Figura 1 — Modelo Entidad–Relación (Notación Chen):** 
 
-**Figura 2 — Diagrama de Contexto de Negocio (Notación Tablas Relacionales):** representa el modelo físico con tablas, claves primarias (PK) y claves foráneas (FK), incluyendo la tabla intermedia **Reporte_Profesor** que modela la relación muchos a muchos entre reportes y profesores.
+
+**Figura 2 — Diagrama de Contexto de Negocio (Notación Tablas Relacionales):**
+<img width="711" height="541" alt="DIAGRAMA DE CONTEXTO DE NEGOCIO drawio" src="https://github.com/user-attachments/assets/71766086-c770-41ed-a0d3-87ccf9fbd8fc" />
+
 
 Los diagramas muestran las siguientes relaciones:
 
