@@ -2,7 +2,7 @@
 
 ## 🔖 Nombre del Taller
 
-Taller 2 - Modelado de Arquitectura Empresarial para la Gestión de Información en la Clínica Salud Viva
+Taller 2 - Modelado de Arquitectura Empresarial para Sistema de Gestión de Encuestas Académicas
 
 ## 👥 Integrantes del equipo
 
