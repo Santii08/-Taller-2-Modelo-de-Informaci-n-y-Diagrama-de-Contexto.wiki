@@ -77,9 +77,7 @@ El modelo incluye dos representaciones complementarias:
 <img width="1034" height="844" alt="{BD0A9FC6-AE42-4A18-9743-DAD04E5C8A4C}" src="https://github.com/user-attachments/assets/86ed0775-6666-495a-85ef-4bf1408a3add" />
 
 **Figura 2 — Diagrama de Contexto de Negocio (Notación Tablas Relacionales):**
-![DIAGRAMA DE CONTEXTO DE NEGOCIO drawio](https://github.com/user-attachments/assets/73c46975-68d3-43d5-8a53-3c38017ed06a)
-
-
+<img width="983" height="750" alt="image" src="https://github.com/user-attachments/assets/5ccb01b8-bbfd-4bfa-9157-99d98fe858b5" />
 Los diagramas muestran las siguientes relaciones:
 
 - La Directiva **genera** uno o muchos Reportes (1:N).
