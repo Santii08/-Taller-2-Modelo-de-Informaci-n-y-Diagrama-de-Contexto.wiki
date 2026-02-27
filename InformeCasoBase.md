@@ -1,10 +1,10 @@
-# 📄 Informe Técnico del Caso Base
+# Informe Técnico del Caso Base
 
-## 🔖 Nombre del Taller
+## Nombre del Taller
 
 Taller 2 - Modelado de Arquitectura Empresarial para la Gestión de Información en la Clínica Salud Viva
 
-## 👥 Integrantes del equipo
+## Integrantes del equipo
 
 * Daniel Santiago Ramírez Chinchilla (danielsramirez@unisabana.edu.co | Santii08)
 * Juan Pablo Aponte Veloza (juanapve@unisabana.edu.co)
@@ -35,7 +35,7 @@ Finalmente, el modelo fue revisado y ajustado para asegurar que representara cor
 
 ---
 
-## 🧩 Análisis del modelo propuesto
+## Análisis del modelo propuesto
 
 El modelo propuesto está estructurado como un modelo de entidades de información, el cual representa los datos principales que utiliza el sistema clínico.
 
@@ -64,7 +64,7 @@ En sistemas reales como SAP Healthcare o sistemas HIS, este tipo de modelado es 
 
 ---
 
-## 📈 Diagrama final entregado
+## Diagrama final entregado
 
 Enlace al modelo:  
 <img width="614" height="608" alt="image" src="https://github.com/user-attachments/assets/5058d102-3168-4167-be6d-961b0f9291c0" />
@@ -90,7 +90,7 @@ Este tipo de modelo es utilizado en sistemas reales de gestión hospitalaria, do
 
 ---
 
-## 📋 Tabla de entidades
+## Tabla de entidades
 
 | Nombre de la entidad | Tipo | Descripción | Responsable |
 |----------------------|------|-------------|-------------|
