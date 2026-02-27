@@ -74,7 +74,7 @@ En sistemas reales como plataformas LMS (Learning Management Systems) o sistemas
 El modelo incluye dos representaciones complementarias:
 
 **Figura 1 — Modelo Entidad–Relación (Notación Chen):** 
-[Diagrama sin título.drawio](https://github.com/user-attachments/files/25591806/Diagrama.sin.titulo.drawio)
+![Diagrama sin título drawio (1)](https://github.com/user-attachments/assets/bcd490dd-367e-489c-8564-b310c72ce916)
 
 **Figura 2 — Diagrama de Contexto de Negocio (Notación Tablas Relacionales):**
 ![DIAGRAMA DE CONTEXTO DE NEGOCIO drawio](https://github.com/user-attachments/assets/73c46975-68d3-43d5-8a53-3c38017ed06a)
